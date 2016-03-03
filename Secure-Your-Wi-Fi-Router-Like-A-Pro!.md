@@ -4,6 +4,10 @@ Below are easy to follow security tips for using Wi-Fi Router so your private ne
 ![](http://4.bp.blogspot.com/-TnCKnDON4u8/UTthoSY5UGI/AAAAAAAAHYw/RkLLOKzcrWI/s640/dir-615.jpg)
 
 * Default administrative URL (e.g., 192.168.1.1). Changing the standard "web address" or can enhance your online security. For instance, you can modify the admin URL path (aka, "Admin routing") manually this way: 192.168.1.1 > 192.168.2.1 or 192.168.1.1:279.
-* Change Default SSID Name. Usually, The value or name is the vendor's company name or brand, such as Verizon. Changing such an item has been known as an important measure to shop sharing your internet connection even personal information with undesired individuals even orgs.
+* Change Default SSID Name. Usually, The value or name is the vendor's company name or brand, such as Verizon. Changing such an item has been known as an important measure to stop sharing your internet connection even personal information with undesired individuals even orgs.
 
 ![](https://www.verizon.com/cs/groups/public/documents/onecmsresource/basicsecurity_ssid5_ecaf.jpg)
+
+* Broadcast or stop sharing your SSID? At least, you should build up another line of defense for your local networking by enabling a more secure "Security Mode" (e.g., [WPA - PSK](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access)). This typically allows you to stop unwanted personals from using or "sharing" your ISP without permissions.
+
+![](http://www.tp-link.com/resources/images/faq/2008326154825407.jpg)
