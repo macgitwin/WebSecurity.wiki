@@ -1,1 +1,0 @@
-For more recent updates and in-depth information, you can pay a visit to my personal blog at [WordPress.com here](https://removeunwantedprograms.wordpress.com/).
