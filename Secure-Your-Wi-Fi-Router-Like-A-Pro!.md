@@ -15,4 +15,11 @@ Below are easy to follow security tips for using Wi-Fi Router so your private ne
 * MAC Filtering. Enabling this additional security settings also allows you to manage your local networking efficiently. 
 
 ![](http://www.dlink.cc/wp-content/uploads/2010/08/dlink-mac-filter1.gif)
+![](http://www.dlink.cc/wp-content/uploads/2010/08/Mac-filtering.gif)
+
+(Credit: DLink.cc)
+
+Additional security measures for your internet security:
+* Turn off your device in time.
+* Beware of Trojan Horses - which have been known as the biggest threats to personal web security. In order to get yourself started the proactive way, perform these actions: 1) always keep your operating system and antivirus program like [Windows Defender](http://news.yahoo.com/microsoft-upgrades-windows-defender-better-182348373.html) up-to-date. Or, simply, you should get the most out of Google's VirusTotal, ensuring that you're protected from internet [greyware, riskware, drive-bys](https://removeunwantedprograms.wordpress.com/2015/11/15/uninstall-megabackup-for-macwindows/) ( * downware or bloatware powered setup files) and such. More, this article contains almost everything that helps secure your [desktop](https://removeunwantedprograms.wordpress.com/2016/02/25/remove-web-bar-from-screen/), browser settings (e.g., [homepage](https://removeunwantedprograms.wordpress.com/2015/12/07/how-to-remove-ask-toolbar/)), programs list; 2) always scan your downloads before running or opening them directly; 3) test your application on a VMware Station if your machine meets the recommended [system requirements](http://pubs.vmware.com/workstation-9/index.jsp#com.vmware.ws.get_started.doc/GUID-3CF87F1D-FD14-4FBA-A00C-F13D65825CA5.html); 
 
