@@ -11,3 +11,8 @@ Below are easy to follow security tips for using Wi-Fi Router so your private ne
 * Broadcast or stop sharing your SSID? At least, you should build up another line of defense for your local networking by enabling a more secure "Security Mode" (e.g., [WPA - PSK](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access)). This typically allows you to stop unwanted personals from using or "sharing" your ISP without permissions.
 
 ![](http://www.tp-link.com/resources/images/faq/2008326154825407.jpg)
+
+* MAC Filtering. Enabling this additional security settings also allows you to manage your local networking efficiently. 
+
+![](http://www.dlink.cc/wp-content/uploads/2010/08/dlink-mac-filter1.gif)
+
